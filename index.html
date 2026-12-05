@@ -1,1 +1,1391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACADEMY OF INFINITE METAPHYSICS | academyofinfinitemetaphysics.bond — Consciousness Research &amp; Comparative Philosophy in Lee's Summit, MO</title>
+  <meta name="description" content="Official website of ACADEMY OF INFINITE METAPHYSICS (Federal EIN: 23-7428539), a Lee's Summit, Missouri 501(c)(3) educational nonprofit dedicated to metaphysical studies, consciousness research, comparative philosophy, and public symposia." />
 
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#070913',
+              900: '#0D1021',
+              800: '#161B36',
+              700: '#232B52',
+              200: '#C8CEE6',
+              100: '#E8ECF7',
+              50: '#F4F6FC',
+            },
+            brass: {
+              700: '#8A6619',
+              600: '#A97E24',
+              500: '#C59B3B',
+              400: '#D9B664',
+              200: '#EFE0B9',
+              100: '#F8F0DC',
+              50: '#FDF9F0',
+            },
+            parchment: {
+              300: '#D8D0C1',
+              200: '#E7E0D3',
+              100: '#F3EFE6',
+              50: '#FAF7F0',
+            },
+            celestial: {
+              600: '#375A7F',
+              500: '#4A77A8',
+              100: '#E6EFF8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Smooth page view transition */
+    .page-view {
+      display: none;
+      animation: contemplativeReveal 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes contemplativeReveal {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* Subtle sacred-geometry & celestial astrolabe backdrop */
+    .astrolabe-canvas {
+      background-image:
+        radial-gradient(circle at 82% 20%, rgba(197, 155, 59, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 14% 85%, rgba(74, 119, 168, 0.10) 0%, transparent 48%),
+        radial-gradient(circle at 50% 50%, rgba(13, 16, 33, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px;
+    }
+    /* Slow ambient astrolabe ring rotation */
+    @keyframes slowOrbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .orbit-slow {
+      transform-origin: center;
+      animation: slowOrbit 90s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-parchment-50 text-obsidian-900 font-sans antialiased flex flex-col min-h-screen selection:bg-brass-100 selection:text-brass-700">
+
+  <!-- Top Official Scholarly Nonprofit Registry Bar -->
+  <div class="bg-obsidian-950 text-parchment-100 text-xs py-2.5 px-4 border-b border-obsidian-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="inline-flex items-center gap-2 font-bold tracking-wider text-white uppercase">
+          <span class="w-2 h-2 rounded-full bg-brass-500"></span>
+          ACADEMY OF INFINITE METAPHYSICS
+        </span>
+        <span class="hidden md:inline text-obsidian-700">&bull;</span>
+        <span class="text-obsidian-200">501(c)(3) Educational &amp; Philosophical Nonprofit &bull; Federal EIN: <strong class="text-brass-400 font-mono">23-7428539</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-400 hover:text-white underline decoration-brass-500/70 underline-offset-2 transition">
+          media@academyofinfinitemetaphysics.bond
+        </a>
+        <span class="hidden lg:inline text-obsidian-200/80">921 NW COLBERN RD, LEES SUMMIT MO 64086</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Scholarly Navigation Header -->
+  <header class="sticky top-0 z-40 bg-parchment-50/95 backdrop-blur-md border-b border-parchment-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Sacred-Geometry Astrolabe Emblem & Academy Name -->
+        <a href="#home" data-route="home" class="nav-link flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-obsidian-900 border border-brass-500/40 group-hover:border-brass-400 transition-colors flex items-center justify-center text-brass-400 shadow-sm shrink-0">
+            <!-- Bespoke Sacred-Geometry Astrolabe / Metatron-Inspired Lotus Compass SVG -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="4.5" />
+              <polygon points="12,3 19.8,16.5 4.2,16.5" />
+              <polygon points="12,21 19.8,7.5 4.2,7.5" />
+              <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-lg sm:text-xl lg:text-[1.35rem] tracking-wide text-obsidian-900 leading-none">
+              ACADEMY OF INFINITE METAPHYSICS
+            </span>
+            <span class="font-semibold text-[10px] tracking-[0.2em] text-brass-700 uppercase mt-1">
+              Lee's Summit, MO &bull; Consciousness &amp; First Principles
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-1.5" aria-label="Primary Navigation">
+          <a href="#home" data-route="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Home
+          </a>
+          <a href="#about" data-route="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            About Us
+          </a>
+          <a href="#contact" data-route="contact" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Contact Us
+          </a>
+          <a href="#privacy" data-route="privacy" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Privacy Policy
+          </a>
+          <a href="#terms" data-route="terms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Terms of Use
+          </a>
+        </nav>
+
+        <!-- Desktop Action Button -->
+        <div class="hidden lg:flex items-center">
+          <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-brass-400 border border-brass-500/40 text-xs uppercase tracking-wider font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all">
+            <span>Join Symposium</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-obsidian-900 hover:bg-parchment-200/70 focus:outline-none focus:ring-2 focus:ring-obsidian-900">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-parchment-50 border-t border-parchment-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" data-route="home" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Home
+      </a>
+      <a href="#about" data-route="about" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        About Us
+      </a>
+      <a href="#contact" data-route="contact" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Contact Us
+      </a>
+      <a href="#privacy" data-route="privacy" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Privacy Policy
+      </a>
+      <a href="#terms" data-route="terms" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Terms of Use
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- =========================================================
+         PAGE 1: HOME
+         ========================================================= -->
+    <section id="page-home" class="page-view active" aria-labelledby="home-heading">
+
+      <!-- Contemplative Scholarly Hero -->
+      <div class="relative bg-parchment-50 astrolabe-canvas border-b border-parchment-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left 7 Columns: Philosophical Mission & Academic Inquiry -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-parchment-200 shadow-xs text-xs font-semibold text-obsidian-900">
+                <span class="w-2 h-2 rounded-full bg-brass-500"></span>
+                <span>Lee's Summit, Missouri &bull; 501(c)(3) Nonprofit &bull; EIN: 23-7428539</span>
+              </div>
+
+              <h1 id="home-heading" class="font-display font-bold text-4xl sm:text-6xl lg:text-[4.1rem] tracking-tight leading-[1.06] text-obsidian-900">
+                Illuminating First Principles of <span class="italic text-brass-600">Being, Mind,</span> and Cosmos.
+              </h1>
+
+              <p class="text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl">
+                <strong>ACADEMY OF INFINITE METAPHYSICS</strong> is a Lee's Summit, Missouri 501(c)(3) educational and research nonprofit advancing rigorous metaphysical inquiry, consciousness studies, comparative wisdom traditions, and open public symposia for lifelong seekers and scholars.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-brass-400 border border-brass-500/40 font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all">
+                  <span>Inquire About Symposia &amp; Study Circles</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#about" data-route="about" class="nav-link inline-flex items-center justify-center gap-2 bg-white hover:bg-parchment-100 text-obsidian-900 border border-parchment-300 font-semibold px-6 py-3.5 rounded-xl shadow-xs transition-all">
+                  <span>Explore Our Academic Charter</span>
+                </a>
+              </div>
+
+              <!-- Scholarly Benchmarks Strip -->
+              <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-6 border-t border-parchment-200">
+                <div class="bg-white/90 rounded-2xl p-4 border border-parchment-200">
+                  <p class="font-display font-bold text-2xl sm:text-3xl text-obsidian-900 leading-none">501(c)(3)</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-1.5">Public Educational Charity</p>
+                </div>
+                <div class="bg-white/90 rounded-2xl p-4 border border-parchment-200">
+                  <p class="font-display font-bold text-2xl sm:text-3xl text-brass-600 leading-none">4 Tracks</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-1.5">Ontology, Mind &amp; Comparative Philosophy</p>
+                </div>
+                <div class="bg-white/90 rounded-2xl p-4 border border-parchment-200">
+                  <p class="font-display font-bold text-2xl sm:text-3xl text-celestial-600 leading-none">Open Access</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-1.5">Community Dialogues in Missouri</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 Columns: Celestial Astrolabe & Archival Contemplative Card -->
+            <div class="lg:col-span-5 space-y-5">
+              <div class="rounded-3xl overflow-hidden shadow-xl border-2 border-brass-500/40 bg-obsidian-900 aspect-[4/3] relative flex items-center justify-center group">
+                <!-- Curated High-Resolution Cosmic & Classical Observatory Photography -->
+                <img
+                  src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80"
+                  alt="Deep space nebula and celestial cosmos illuminating metaphysical inquiry at ACADEMY OF INFINITE METAPHYSICS"
+                  class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('opacity-35'); this.nextElementSibling.classList.add('opacity-100');"
+                />
+
+                <!-- Sacred-Geometry Astrolabe SVG Overlay & Fallback -->
+                <div class="absolute inset-0 flex items-center justify-center p-8 opacity-35 pointer-events-none transition-opacity">
+                  <svg class="w-full h-full max-w-[270px] max-h-[270px] text-brass-400 drop-shadow" viewBox="0 0 240 240" fill="none" stroke="currentColor" aria-hidden="true">
+                    <!-- Outer Celestial Degree Circle -->
+                    <circle cx="120" cy="120" r="108" stroke-width="0.9" stroke-opacity="0.55" />
+                    <circle cx="120" cy="120" r="98" stroke-width="1.3" stroke-dasharray="3 5" class="orbit-slow" />
+                    <circle cx="120" cy="120" r="82" stroke-width="1" stroke-opacity="0.75" />
+                    <!-- Interlocking Platonic / Sacred Triangles -->
+                    <polygon points="120,22 204.8,169 35.2,169" stroke-width="1.2" stroke-opacity="0.9" />
+                    <polygon points="120,218 204.8,71 35.2,71" stroke-width="1.2" stroke-opacity="0.9" />
+                    <!-- Inner Vesica & Seed of Life Circles -->
+                    <circle cx="120" cy="84" r="36" stroke-width="0.8" stroke-opacity="0.65" />
+                    <circle cx="120" cy="156" r="36" stroke-width="0.8" stroke-opacity="0.65" />
+                    <circle cx="88.8" cy="102" r="36" stroke-width="0.8" stroke-opacity="0.65" />
+                    <circle cx="151.2" cy="102" r="36" stroke-width="0.8" stroke-opacity="0.65" />
+                    <circle cx="88.8" cy="138" r="36" stroke-width="0.8" stroke-opacity="0.65" />
+                    <circle cx="151.2" cy="138" r="36" stroke-width="0.8" stroke-opacity="0.65" />
+                    <!-- Axial Meridian Lines -->
+                    <line x1="120" y1="8" x2="120" y2="232" stroke-width="0.7" stroke-opacity="0.45" />
+                    <line x1="8" y1="120" x2="232" y2="120" stroke-width="0.7" stroke-opacity="0.45" />
+                    <!-- Center Monad Point -->
+                    <circle cx="120" cy="120" r="6" fill="#C59B3B" fill-opacity="0.4" stroke-width="1.5" />
+                    <circle cx="120" cy="120" r="2.2" fill="#D9B664" />
+                  </svg>
+                </div>
+
+                <!-- Floating Registry Overlay -->
+                <div class="absolute bottom-3 left-3 right-3 bg-obsidian-950/90 backdrop-blur-md text-white px-4 py-3 rounded-2xl border border-brass-500/30 flex items-center justify-between">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-widest text-brass-400 font-bold">Official Registry</p>
+                    <p class="text-xs font-semibold text-parchment-100">academyofinfinitemetaphysics.bond &bull; EIN: 23-7428539</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-brass-500/20 border border-brass-400/50 text-brass-400 text-[11px] font-bold">501(c)(3)</span>
+                </div>
+              </div>
+
+              <!-- Contemplative Epigraph Card -->
+              <div class="bg-white rounded-3xl p-6 shadow-sm border border-parchment-200">
+                <p class="text-[11px] font-bold uppercase tracking-widest text-brass-700 mb-1.5">Academic Seat &amp; Reading Room</p>
+                <blockquote class="font-display italic text-xl sm:text-2xl text-obsidian-900 leading-snug">
+                  &ldquo;To inquire into the nature of reality is to unite disciplined reason with direct contemplative insight.&rdquo;
+                </blockquote>
+                <p class="text-xs text-slate-600 mt-3 pt-3 border-t border-parchment-200">
+                  Anchored at <strong>921 NW COLBERN RD, LEES SUMMIT MO 64086</strong>, serving Greater Kansas City and online colloquia worldwide.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Three Pillars of Metaphysical Inquiry -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass-700 mb-2">Three Domains of Scholarship</p>
+            <h2 class="font-display font-bold text-3xl sm:text-5xl text-obsidian-900 leading-tight">
+              Foundations of Infinite Metaphysics
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-slate-600 max-w-md">
+            Our curriculum and public programs bridge classical ontology, contemporary consciousness studies, and lived ethical wisdom.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Pillar 1: Classical & Contemporary Ontology -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-parchment-200 shadow-xs hover:shadow-md transition-all flex flex-col group">
+            <div class="h-48 bg-gradient-to-br from-obsidian-900 via-obsidian-800 to-brass-700 border-b border-brass-500/30 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+                alt="Orbital cosmos and interconnected light illustrating ontology and cosmological philosophy"
+                class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none';"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-900/35 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-5 flex items-end justify-between">
+                <div>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-brass-400 mb-0.5">Domain I</span>
+                  <p class="font-display font-bold text-2xl text-white leading-none">First Principles</p>
+                </div>
+                <svg class="w-10 h-10 text-brass-400/90 shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="32" cy="32" r="24" />
+                  <rect x="15" y="15" width="34" height="34" />
+                  <polygon points="32,8 53,44 11,44" />
+                </svg>
+              </div>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col flex-grow">
+              <h3 class="font-display font-bold text-2xl text-obsidian-900 mb-2.5">Ontology &amp; Cosmological Philosophy</h3>
+              <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+                Structured seminars examining the fundamental structure of being, causality, non-duality, Platonic and Neoplatonic metaphysics, and dialogues between philosophy and modern theoretical physics.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 2: Consciousness Research & Contemplative Phenomenology -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-parchment-200 shadow-xs hover:shadow-md transition-all flex flex-col group">
+            <div class="h-48 bg-gradient-to-br from-obsidian-900 via-celestial-600 to-obsidian-800 border-b border-brass-500/30 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80"
+                alt="Luminous geometric light patterns symbolizing consciousness research and phenomenology"
+                class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none';"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-900/35 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-5 flex items-end justify-between">
+                <div>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-brass-400 mb-0.5">Domain II</span>
+                  <p class="font-display font-bold text-2xl text-white leading-none">Noetic Inquiry</p>
+                </div>
+                <svg class="w-10 h-10 text-brass-400/90 shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="32" cy="32" r="24" />
+                  <circle cx="32" cy="32" r="14" />
+                  <circle cx="32" cy="32" r="5" />
+                  <line x1="8" y1="32" x2="56" y2="32" />
+                </svg>
+              </div>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col flex-grow">
+              <h3 class="font-display font-bold text-2xl text-obsidian-900 mb-2.5">Consciousness &amp; Phenomenology</h3>
+              <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+                Interdisciplinary study of awareness, subjective experience, meditative attention, and contemplative epistemology—welcoming researchers, educators, and reflective practitioners in Missouri.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 3: Comparative Wisdom Traditions & Public Dialogues -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-parchment-200 shadow-xs hover:shadow-md transition-all flex flex-col group">
+            <div class="h-48 bg-gradient-to-br from-obsidian-900 via-obsidian-800 to-brass-600 border-b border-brass-500/30 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80"
+                alt="Classical volumes and philosophical texts representing comparative wisdom traditions and public symposia"
+                class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none';"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-900/35 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-5 flex items-end justify-between">
+                <div>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-brass-400 mb-0.5">Domain III</span>
+                  <p class="font-display font-bold text-2xl text-white leading-none">Perennial Dialogue</p>
+                </div>
+                <svg class="w-10 h-10 text-brass-400/90 shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="25" cy="32" r="16" />
+                  <circle cx="39" cy="32" r="16" />
+                  <circle cx="32" cy="21" r="16" />
+                </svg>
+              </div>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col flex-grow">
+              <h3 class="font-display font-bold text-2xl text-obsidian-900 mb-2.5">Comparative Traditions &amp; Symposia</h3>
+              <p class="text-sm text-slate-600 leading-relaxed flex-grow">
+                Open-access reading circles, inter-tradition philosophical colloquia, and Lee's Summit community forums exploring Vedantic, Hermetic, Stoic, Taoist, and Western metaphysical texts.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Interactive "Study Circles & Symposia Explorer" -->
+      <div class="bg-obsidian-50 border-y border-parchment-200 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div class="max-w-2xl space-y-2">
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-brass-700 bg-brass-100 border border-brass-200 px-3.5 py-1 rounded-full">
+                Interactive Academic Catalog
+              </span>
+              <h2 class="font-display font-bold text-3xl sm:text-4xl text-obsidian-900">
+                Study Circles &amp; Symposia Explorer
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-base">
+                Filter our non-commercial educational offerings by discipline and expand any colloquium card to review syllabus themes, format, and open registration details.
+              </p>
+            </div>
+
+            <!-- Filterable Discipline Pills -->
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Study Circles and Symposia">
+              <button type="button" data-filter="all" class="symposium-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-obsidian-900 text-brass-400 border-obsidian-900">
+                All Offerings (4)
+              </button>
+              <button type="button" data-filter="ontology" class="symposium-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-obsidian-900 border-parchment-300 hover:bg-parchment-100">
+                Ontology &amp; Cosmology
+              </button>
+              <button type="button" data-filter="consciousness" class="symposium-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-obsidian-900 border-parchment-300 hover:bg-parchment-100">
+                Consciousness Research
+              </button>
+              <button type="button" data-filter="symposia" class="symposium-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-obsidian-900 border-parchment-300 hover:bg-parchment-100">
+                Public Symposia
+              </button>
+            </div>
+          </div>
+
+          <!-- Filterable & Expandable Program Cards -->
+          <div id="symposia-grid" class="grid md:grid-cols-2 gap-6">
+
+            <!-- Offering 1 -->
+            <div data-category="ontology" class="symposium-card bg-white rounded-3xl p-6 sm:p-7 border border-parchment-200 shadow-xs flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-brass-100 text-brass-700 text-xs font-bold">Ontology Seminar</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">Bi-Weekly &bull; Hybrid</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">Foundations of Infinite Being &amp; First Principles</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  A guided close-reading seminar tracing the metaphysics of unity, infinity, and substance from Parmenides and Plotinus to Spinoza and modern process philosophy.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-parchment-200">
+                <button type="button" class="expand-symposium-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-brass-700 transition" aria-expanded="false">
+                  <span>View Syllabus &amp; Participation Details</span>
+                  <svg class="symposium-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="symposium-details hidden mt-3 pt-3 border-t border-dashed border-parchment-300 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-obsidian-900">Format:</strong> In-person reading circle in Lee's Summit, MO with simultaneous live-stream access for remote fellows.</p>
+                  <p><strong class="text-obsidian-900">Tuition Policy:</strong> Free and open to the public under our 501(c)(3) educational charter (EIN: 23-7428539).</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-brass-700 font-bold hover:underline pt-1">Request Reading Packet &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Offering 2 -->
+            <div data-category="consciousness" class="symposium-card bg-white rounded-3xl p-6 sm:p-7 border border-parchment-200 shadow-xs flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-celestial-100 text-celestial-600 text-xs font-bold">Consciousness Colloquium</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">Monthly &bull; Seminar</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">The Hard Problem of Consciousness &amp; Non-Dual Awareness</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  An interdisciplinary forum comparing analytic philosophy of mind, panpsychism, phenomenology, and classical contemplative accounts of pure awareness.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-parchment-200">
+                <button type="button" class="expand-symposium-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-brass-700 transition" aria-expanded="false">
+                  <span>View Syllabus &amp; Participation Details</span>
+                  <svg class="symposium-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="symposium-details hidden mt-3 pt-3 border-t border-dashed border-parchment-300 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-obsidian-900">Focus Areas:</strong> Qualia, intentionality, contemplative attention, and epistemological humility.</p>
+                  <p><strong class="text-obsidian-900">Contact Desk:</strong> Submit discussion papers or seminar inquiries to <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-700 underline font-semibold">media@academyofinfinitemetaphysics.bond</a>.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-brass-700 font-bold hover:underline pt-1">Inquire About Colloquium &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Offering 3 -->
+            <div data-category="symposia" class="symposium-card bg-white rounded-3xl p-6 sm:p-7 border border-parchment-200 shadow-xs flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-obsidian-100 text-obsidian-800 text-xs font-bold">Comparative Philosophy</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">Quarterly &bull; Lee's Summit</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">East–West Metaphysical Dialogues &amp; Sacred Geometry</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Exploring convergences across Advaita Vedanta, Taoist cosmology, Stoic logos, and classical harmonic proportion in art, architecture, and ethics.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-parchment-200">
+                <button type="button" class="expand-symposium-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-brass-700 transition" aria-expanded="false">
+                  <span>View Syllabus &amp; Participation Details</span>
+                  <svg class="symposium-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="symposium-details hidden mt-3 pt-3 border-t border-dashed border-parchment-300 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-obsidian-900">Community Access:</strong> Hosted in Lee's Summit, MO for educators, students, artists, and curious citizens.</p>
+                  <p><strong class="text-obsidian-900">Archival Materials:</strong> Annotated bibliographies and study guides distributed free to attendees.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-brass-700 font-bold hover:underline pt-1">Reserve Symposium Seat &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Offering 4 -->
+            <div data-category="symposia" class="symposium-card bg-white rounded-3xl p-6 sm:p-7 border border-parchment-200 shadow-xs flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Public Lecture Series</span>
+                  <span class="text-xs font-mono font-semibold text-slate-600">EIN: 23-7428539</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl text-obsidian-900">Lee's Summit Community Philosophy &amp; Ethics Forum</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Moderated civic roundtables bringing metaphysical reflection into everyday questions of meaning, stewardship, human dignity, and ethical clarity.
+                </p>
+              </div>
+
+              <div class="pt-4 mt-4 border-t border-parchment-200">
+                <button type="button" class="expand-symposium-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-obsidian-900 hover:text-brass-700 transition" aria-expanded="false">
+                  <span>View Syllabus &amp; Participation Details</span>
+                  <svg class="symposium-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="symposium-details hidden mt-3 pt-3 border-t border-dashed border-parchment-300 text-xs text-slate-600 space-y-2">
+                  <p><strong class="text-obsidian-900">Administrative Office:</strong> 921 NW COLBERN RD, LEES SUMMIT MO 64086.</p>
+                  <p><strong class="text-obsidian-900">Academic Partnerships:</strong> Open to local libraries, colleges, and community reading groups.</p>
+                  <a href="#contact" data-route="contact" class="nav-link inline-block text-brass-700 font-bold hover:underline pt-1">Propose a Dialogue Topic &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Academic Call-to-Action Banner -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="bg-obsidian-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-brass-500/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-brass-400 bg-obsidian-800 px-3.5 py-1 rounded-full border border-brass-500/30">
+              Lee's Summit, MO &bull; 501(c)(3) Nonprofit
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
+              Engage With ACADEMY OF INFINITE METAPHYSICS
+            </h2>
+            <p class="text-obsidian-200 text-sm sm:text-base leading-relaxed">
+              Connect with <strong>ACADEMY OF INFINITE METAPHYSICS</strong> (Federal EIN: <strong>23-7428539</strong>) via <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-400 font-semibold underline">media@academyofinfinitemetaphysics.bond</a> or by correspondence to <strong>921 NW COLBERN RD, LEES SUMMIT MO 64086</strong> for seminar schedules, research fellowship inquiries, or grant documentation.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="#contact" data-route="contact" class="nav-link bg-brass-500 hover:bg-brass-400 text-obsidian-950 font-bold px-6 py-3.5 rounded-xl shadow-sm transition">
+              Contact the Academy
+            </a>
+            <a href="#about" data-route="about" class="nav-link bg-white/10 hover:bg-white/15 text-white border border-white/20 font-semibold px-6 py-3.5 rounded-xl transition">
+              About Our Charter
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: ABOUT US
+         ========================================================= -->
+    <section id="page-about" class="page-view" aria-labelledby="about-heading">
+      <!-- About Us Header Banner -->
+      <div class="relative bg-obsidian-900 text-white border-b border-brass-500/30 overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80"
+          alt="Classical archival library and seminar reading room representing the scholarly charter of ACADEMY OF INFINITE METAPHYSICS"
+          class="absolute inset-0 w-full h-full object-cover opacity-25"
+          onerror="this.style.display='none';"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950/90 via-obsidian-900/80 to-obsidian-900/65"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass-400 mb-2">Institutional Charter &amp; Philosophy</p>
+          <h1 id="about-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight mb-4">
+            About ACADEMY OF INFINITE METAPHYSICS
+          </h1>
+          <p class="text-obsidian-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            A Lee's Summit, Missouri 501(c)(3) nonprofit institution dedicated to advancing non-sectarian metaphysical scholarship, consciousness research, comparative philosophy, and accessible public education.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Charter, Mission, Vision, Guiding Canons -->
+          <div class="lg:col-span-7 space-y-6 text-slate-700 leading-relaxed">
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-obsidian-900">
+              A Sanctuary for Rigorous Metaphysical &amp; Noetic Inquiry
+            </h2>
+            <p>
+              Founded in <strong>Lee's Summit, Missouri</strong>, <strong>ACADEMY OF INFINITE METAPHYSICS</strong> (Federal EIN: <strong>23-7428539</strong>) addresses a vital cultural need: creating an independent, non-commercial, intellectually disciplined forum where fundamental questions of existence, consciousness, ethics, and meaning can be explored without dogma or commercial gatekeeping.
+            </p>
+            <p>
+              Operating from <strong>921 NW COLBERN RD, LEES SUMMIT MO 64086</strong>, the Academy convenes reading circles, interdisciplinary symposia, and public lectures that place classical metaphysical traditions—from Platonism and Stoicism to Vedanta and Taoism—into constructive dialogue with contemporary philosophy of mind and cosmology.
+            </p>
+
+            <!-- Contemplative Study Space Photograph -->
+            <figure class="rounded-3xl overflow-hidden border border-parchment-200 bg-obsidian-900 shadow-xs my-2">
+              <div class="aspect-[16/9] relative overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1000&q=80"
+                  alt="Quiet contemplative study space with philosophical texts and warm reading light"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full bg-gradient-to-br from-obsidian-900 to-brass-700 flex items-center justify-center p-6 text-center text-white">
+                  <p class="font-display italic text-2xl text-brass-400">Contemplative Study &amp; Philosophical Dialogue in Lee's Summit, MO</p>
+                </div>
+              </div>
+              <figcaption class="px-5 py-3 bg-white text-xs text-slate-600 border-t border-parchment-200 flex items-center justify-between gap-2">
+                <span>Contemplative Reading &amp; Seminar Traditions</span>
+                <span class="font-mono text-brass-700 font-semibold">Lee's Summit, MO 64086</span>
+              </figcaption>
+            </figure>
+
+            <!-- Mission & Vision Cards -->
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-white p-6 rounded-2xl border border-parchment-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-brass-700 uppercase tracking-wider mb-1">Our Mission</span>
+                <h3 class="font-display font-bold text-2xl text-obsidian-900 mb-2">Open Philosophical Education</h3>
+                <p class="text-sm text-slate-600">To foster rigorous inquiry into consciousness, ontology, and comparative wisdom traditions through free seminars, public symposia, and scholarly resources in Missouri and beyond.</p>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-parchment-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-celestial-600 uppercase tracking-wider mb-1">Our Vision</span>
+                <h3 class="font-display font-bold text-2xl text-obsidian-900 mb-2">Wisdom in Civic Life</h3>
+                <p class="text-sm text-slate-600">An enlightened, reflective community where contemplative depth and critical reasoning enrich ethical stewardship, mutual understanding, and lifelong learning.</p>
+              </div>
+            </div>
+
+            <!-- Four Scholarly Canons -->
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-obsidian-900 pt-2">
+              Four Canons of the Academy
+            </h3>
+            <div class="grid sm:grid-cols-2 gap-4 pt-1">
+              <div class="bg-white p-5 rounded-2xl border border-parchment-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-brass-700 uppercase tracking-wider mb-1">Canon I &bull; Inquiry</span>
+                <h4 class="font-display font-bold text-xl text-obsidian-900 mb-1.5">Non-Dogmatic Rigor</h4>
+                <p class="text-sm text-slate-600">Questions are welcomed over orthodoxy; texts and hypotheses are examined with philosophical clarity and intellectual honesty.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-parchment-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-celestial-600 uppercase tracking-wider mb-1">Canon II &bull; Pluralism</span>
+                <h4 class="font-display font-bold text-xl text-obsidian-900 mb-1.5">Comparative Breadth</h4>
+                <p class="text-sm text-slate-600">We honor insights across global philosophical, contemplative, and scientific traditions without sectarian exclusivity.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-parchment-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-brass-700 uppercase tracking-wider mb-1">Canon III &bull; Access</span>
+                <h4 class="font-display font-bold text-xl text-obsidian-900 mb-1.5">Public Charitable Mission</h4>
+                <p class="text-sm text-slate-600">Educational symposia, study guides, and community forums are offered on a charitable, public-benefit basis.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-parchment-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-obsidian-800 uppercase tracking-wider mb-1">Canon IV &bull; Ethics</span>
+                <h4 class="font-display font-bold text-xl text-obsidian-900 mb-1.5">Contemplative Responsibility</h4>
+                <p class="text-sm text-slate-600">Metaphysical study culminates in compassion, integrity, and constructive service to our Lee's Summit neighbors.</p>
+              </div>
+            </div>
+
+            <!-- Governance & 501(c)(3) Stewardship Overview -->
+            <div class="bg-obsidian-50 rounded-3xl p-6 sm:p-7 border border-obsidian-200 space-y-3 mt-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-obsidian-800">Governance &amp; 501(c)(3) Accountability</span>
+              <h3 class="font-display font-bold text-2xl text-obsidian-900">Nonprofit Stewardship &amp; Public Transparency</h3>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                <strong>ACADEMY OF INFINITE METAPHYSICS</strong> is organized exclusively for charitable and educational purposes under Section 501(c)(3) of the Internal Revenue Code (Federal EIN: <strong>23-7428539</strong>) and the laws of the <strong>State of Missouri</strong>. Governed by a volunteer Board of Trustees, the Academy maintains transparent financial records, annual IRS Form 990 filings, and strict non-commercial educational standards.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Official Registry & Academic Council Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-parchment-200 shadow-sm space-y-6">
+              <div class="border-b border-parchment-200 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brass-700">Public Registry Profile</span>
+                <h2 class="font-display font-bold text-2xl text-obsidian-900 mt-1">Official Institutional Credentials</h2>
+              </div>
+
+              <dl class="space-y-4 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Legal Organization Name</dt>
+                  <dd class="font-bold text-obsidian-900 text-base mt-0.5">ACADEMY OF INFINITE METAPHYSICS</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Federal Tax ID (EIN)</dt>
+                  <dd class="font-mono font-bold text-obsidian-900 text-base mt-0.5">23-7428539</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Tax-Exempt Classification</dt>
+                  <dd class="font-medium text-obsidian-900 mt-0.5">501(c)(3) Educational &amp; Philosophical Nonprofit</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Mailing &amp; Administrative Address</dt>
+                  <dd class="font-medium text-obsidian-900 mt-0.5">921 NW COLBERN RD, LEES SUMMIT MO 64086</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Official Media &amp; Inquiry Email</dt>
+                  <dd class="mt-0.5">
+                    <a href="mailto:media@academyofinfinitemetaphysics.bond" class="font-semibold text-brass-700 hover:underline break-all">
+                      media@academyofinfinitemetaphysics.bond
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Official Domain</dt>
+                  <dd class="font-semibold text-obsidian-900 mt-0.5 break-all">academyofinfinitemetaphysics.bond</dd>
+                </div>
+              </dl>
+
+              <div class="pt-2">
+                <a href="#contact" data-route="contact" class="nav-link w-full inline-flex items-center justify-center bg-obsidian-900 hover:bg-obsidian-800 text-brass-400 border border-brass-500/40 font-semibold py-3.5 px-5 rounded-xl transition">
+                  Correspond With the Academy
+                </a>
+              </div>
+            </div>
+
+            <!-- Academic Council & Lee's Summit Community Card -->
+            <div class="bg-obsidian-900 text-white rounded-3xl p-6 sm:p-7 border border-brass-500/30 space-y-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-brass-400">Academic Fellowship</span>
+              <h3 class="font-display font-bold text-2xl text-white">Rooted in Lee's Summit, Missouri</h3>
+              <p class="text-xs sm:text-sm text-obsidian-200 leading-relaxed">
+                Our volunteer trustees, seminar moderators, and visiting lecturers bring backgrounds in philosophy, history of ideas, contemplative education, and community humanities across Jackson County and Greater Kansas City.
+              </p>
+              <div class="pt-2 border-t border-obsidian-800 text-xs text-obsidian-200 flex items-center justify-between">
+                <span>Jurisdiction: <strong class="text-white">State of Missouri</strong></span>
+                <span>Seat: <strong class="text-brass-400">Lee's Summit, MO 64086</strong></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: CONTACT US
+         ========================================================= -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-heading">
+      <div class="relative bg-obsidian-900 text-white py-14 sm:py-20 border-b border-brass-500/30 overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80"
+          alt="Classical bound books and scholarly correspondence desk at ACADEMY OF INFINITE METAPHYSICS"
+          class="absolute inset-0 w-full h-full object-cover opacity-25"
+          onerror="this.style.display='none';"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950/90 via-obsidian-900/80 to-obsidian-900/65"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass-400 mb-2">Academic Desk &amp; Public Registry</p>
+          <h1 id="contact-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight mb-4">
+            Contact Us
+          </h1>
+          <p class="text-obsidian-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Reach out to <strong>ACADEMY OF INFINITE METAPHYSICS</strong> for seminar registration, research symposium proposals, media inquiries, or 501(c)(3) organizational verification.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <!-- Left Column: Official Organization Details Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-parchment-200 shadow-sm space-y-6">
+              <div>
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-brass-700 bg-brass-50 border border-brass-200 px-3 py-1 rounded-full mb-2">
+                  Official Directory
+                </span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-obsidian-900 leading-tight">
+                  ACADEMY OF INFINITE METAPHYSICS
+                </h2>
+                <p class="text-sm text-slate-600 mt-1.5">
+                  Official credentials for academic correspondence, media requests, and 501(c)(3) verification.
+                </p>
+              </div>
+
+              <div class="space-y-5 pt-2">
+                <!-- Organization Name -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-obsidian-100 text-obsidian-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Organization Name</p>
+                    <p class="font-bold text-obsidian-900 text-base">ACADEMY OF INFINITE METAPHYSICS</p>
+                  </div>
+                </div>
+
+                <!-- Email + One-Click Copy Button -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-brass-100 text-brass-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Email</p>
+                    <a href="mailto:media@academyofinfinitemetaphysics.bond" class="font-semibold text-brass-700 hover:underline break-all block mt-0.5">
+                      media@academyofinfinitemetaphysics.bond
+                    </a>
+                    <button id="copy-email-btn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-obsidian-900 bg-obsidian-100 hover:bg-obsidian-200 px-3 py-1.5 rounded-lg transition">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                      </svg>
+                      <span id="copy-email-label">Copy Email Address</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Federal EIN -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-celestial-100 text-celestial-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Federal EIN</p>
+                    <p class="font-mono font-bold text-obsidian-900 text-base">23-7428539</p>
+                  </div>
+                </div>
+
+                <!-- Mailing & Administrative Address -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-brass-100 text-brass-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Address</p>
+                    <p class="font-bold text-obsidian-900 text-base">921 NW COLBERN RD, LEES SUMMIT MO 64086</p>
+                  </div>
+                </div>
+
+                <!-- Official Domain -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-obsidian-100 text-obsidian-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Official Domain</p>
+                    <p class="font-semibold text-obsidian-900 text-base break-all">academyofinfinitemetaphysics.bond</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Academic Notice Card -->
+            <div class="bg-brass-50 border border-brass-200 rounded-2xl p-5 text-xs text-obsidian-900 leading-relaxed">
+              <p class="font-bold uppercase tracking-wider text-brass-700 mb-1">Educational &amp; Philosophical Scope</p>
+              <p>
+                <strong>ACADEMY OF INFINITE METAPHYSICS</strong> provides non-sectarian educational seminars, philosophical research colloquia, and community humanities dialogues. We do not provide medical, psychiatric, legal, or financial advice.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Validated Correspondence & Symposium Inquiry Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-parchment-200 shadow-sm">
+              <h2 class="font-display font-bold text-3xl text-obsidian-900 mb-2">Academy Correspondence Form</h2>
+              <p class="text-sm text-slate-600 mb-6">
+                Send your inquiry to our Lee's Summit academic office and our coordinators will respond within 1–2 business days.
+              </p>
+
+              <!-- Form Validation & Confirmation Alert -->
+              <div id="contact-feedback" class="hidden mb-6 p-4 rounded-2xl border text-sm" role="status" aria-live="polite"></div>
+
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Full Name *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="e.g., Dr. Elena Vance" class="w-full px-4 py-3 rounded-xl border border-parchment-300 bg-parchment-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Email Address *</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="scholar@example.org" class="w-full px-4 py-3 rounded-xl border border-parchment-300 bg-parchment-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-topic" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Area of Inquiry</label>
+                  <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-xl border border-parchment-300 bg-parchment-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition">
+                    <option value="Study Circle & Seminar Enrollment">Study Circle &amp; Seminar Enrollment</option>
+                    <option value="Consciousness Research Colloquium">Consciousness Research Colloquium</option>
+                    <option value="Public Symposium & Speaker Proposal">Public Symposium &amp; Speaker Proposal</option>
+                    <option value="Media & Press Inquiry">Media &amp; Press Inquiry</option>
+                    <option value="501(c)(3) Donor & Institutional Verification (EIN: 23-7428539)">501(c)(3) Donor &amp; Institutional Verification (EIN: 23-7428539)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-obsidian-900 mb-1.5">Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="Share your philosophical interests, seminar questions, or institutional verification request..." class="w-full px-4 py-3 rounded-xl border border-parchment-300 bg-parchment-50/70 text-obsidian-900 focus:outline-none focus:ring-2 focus:ring-obsidian-900 focus:bg-white transition"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                  <p class="text-xs text-slate-500">
+                    Direct email: <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-700 font-semibold hover:underline break-all">media@academyofinfinitemetaphysics.bond</a>
+                  </p>
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 bg-obsidian-900 hover:bg-obsidian-800 text-brass-400 border border-brass-500/40 font-semibold px-6 py-3.5 rounded-xl shadow-sm transition shrink-0">
+                    <span>Send Correspondence</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: PRIVACY POLICY
+         ========================================================= -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacy-heading">
+      <div class="bg-obsidian-900 text-white py-14 sm:py-16 border-b border-brass-500/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass-400 mb-2">Institutional Governance &amp; Privacy</p>
+          <h1 id="privacy-heading" class="font-display font-bold text-4xl sm:text-5xl tracking-tight mb-3">
+            Privacy Policy
+          </h1>
+          <p class="text-obsidian-200 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>academyofinfinitemetaphysics.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-parchment-200 shadow-xs space-y-8 text-slate-700 leading-relaxed">
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-obsidian-50 border border-obsidian-200 text-sm text-obsidian-900">
+            <strong>ACADEMY OF INFINITE METAPHYSICS</strong> (Federal EIN: <strong>23-7428539</strong>), located at <strong>921 NW COLBERN RD, LEES SUMMIT MO 64086</strong>, respects the intellectual freedom and personal privacy of all seminar participants, scholars, donors, media contacts, and visitors to <strong>academyofinfinitemetaphysics.bond</strong>.
+          </div>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">1. Information We Collect</h2>
+            <p>We collect only personal information voluntarily provided to support our charitable and educational mission:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li><strong>Symposium &amp; Study Circle Inquiries:</strong> Name, email address, topic preferences, and correspondence submitted via our online form or sent to <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-700 underline">media@academyofinfinitemetaphysics.bond</a>.</li>
+              <li><strong>Academic &amp; Media Communications:</strong> Professional affiliation, press credentials, or speaker proposals submitted by researchers, journalists, and partner institutions.</li>
+              <li><strong>Charitable Contribution Records:</strong> Donor name, mailing address, email, and contribution amount maintained solely to issue IRS 501(c)(3) tax acknowledgments under EIN <strong>23-7428539</strong>. Payment card numbers are processed exclusively by PCI-DSS compliant payment processors and are never stored on our servers.</li>
+              <li><strong>Technical Diagnostics:</strong> Aggregated, non-identifying server logs (such as browser type and device viewport) used strictly to maintain website reliability and accessibility.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">2. How We Use Information</h2>
+            <p>Information collected through <strong>academyofinfinitemetaphysics.bond</strong> is used exclusively to:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li>Distribute reading packets, seminar schedules, and colloquium invitations requested by participants.</li>
+              <li>Respond to academic, press, and institutional verification inquiries.</li>
+              <li>Fulfill federal and State of Missouri nonprofit recordkeeping and tax-acknowledgment obligations.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">3. Non-Commercial &amp; Zero Data-Selling Pledge</h2>
+            <p>
+              <strong>ACADEMY OF INFINITE METAPHYSICS</strong> does <strong>not</strong> sell, rent, trade, or lease participant rosters, mailing lists, or donor records to commercial marketers, advertisers, or data brokers. We share information only with essential infrastructure providers bound by strict confidentiality obligations or when required by applicable law.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">4. Data Security &amp; Retention</h2>
+            <p>
+              We safeguard communications transmitted via <strong>academyofinfinitemetaphysics.bond</strong> using HTTPS/TLS encryption and restricted administrative access, retaining records only for the duration necessary to fulfill educational programming or statutory nonprofit compliance.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">5. Governing Law &amp; Privacy Inquiries</h2>
+            <p>
+              This Privacy Policy is governed by the laws of the <strong>State of Missouri</strong>. To access, update, or request deletion of your personal information, please contact us:
+            </p>
+            <div class="bg-parchment-50 p-4 rounded-2xl border border-parchment-200 text-sm text-obsidian-900 space-y-1">
+              <p><strong>Organization:</strong> ACADEMY OF INFINITE METAPHYSICS</p>
+              <p><strong>Federal EIN:</strong> 23-7428539</p>
+              <p><strong>Email:</strong> <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-700 font-semibold hover:underline break-all">media@academyofinfinitemetaphysics.bond</a></p>
+              <p><strong>Address:</strong> 921 NW COLBERN RD, LEES SUMMIT MO 64086</p>
+              <p><strong>Official Domain:</strong> academyofinfinitemetaphysics.bond</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: TERMS OF USE
+         ========================================================= -->
+    <section id="page-terms" class="page-view" aria-labelledby="terms-heading">
+      <div class="bg-obsidian-900 text-white py-14 sm:py-16 border-b border-brass-500/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brass-400 mb-2">Legal &amp; Academic Terms</p>
+          <h1 id="terms-heading" class="font-display font-bold text-4xl sm:text-5xl tracking-tight mb-3">
+            Terms of Use
+          </h1>
+          <p class="text-obsidian-200 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>academyofinfinitemetaphysics.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-parchment-200 shadow-xs space-y-8 text-slate-700 leading-relaxed">
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">1. Acceptance of Terms</h2>
+            <p>
+              Welcome to <strong>academyofinfinitemetaphysics.bond</strong>, the official website of <strong>ACADEMY OF INFINITE METAPHYSICS</strong> (Federal EIN: <strong>23-7428539</strong>). By accessing or using this website, you agree to be bound by these Terms of Use and our Privacy Policy. If you do not agree to these Terms, please refrain from using the website.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">2. Educational &amp; Non-Clinical Disclaimer</h2>
+            <p>
+              <strong>ACADEMY OF INFINITE METAPHYSICS</strong> is a tax-exempt 501(c)(3) educational and philosophical nonprofit organization. All seminars, study circles, symposia, and publications available through <strong>academyofinfinitemetaphysics.bond</strong> are provided solely for educational, philosophical, and cultural enrichment. Content on this website does not constitute medical, psychological, psychiatric, legal, or financial advice, nor does participation confer accredited academic degrees.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">3. Intellectual Property &amp; Fair Academic Citation</h2>
+            <p>
+              All original essays, syllabus outlines, astrolabe SVG graphics, and branding on <strong>academyofinfinitemetaphysics.bond</strong> are the property of <strong>ACADEMY OF INFINITE METAPHYSICS</strong> unless otherwise noted. Educators, students, and community study groups may quote or reproduce materials for non-commercial educational purposes with clear attribution to <strong>ACADEMY OF INFINITE METAPHYSICS</strong>.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">4. Respectful Academic Conduct</h2>
+            <p>Users agree to engage with <strong>academyofinfinitemetaphysics.bond</strong> in good faith and agree not to:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li>Submit false, defamatory, harassing, or fraudulent communications through our correspondence forms.</li>
+              <li>Attempt to interfere with the technical security, servers, or availability of the website.</li>
+              <li>Deploy automated scrapers or bots to harvest email addresses or content for commercial solicitation.</li>
+              <li>Misrepresent affiliation with or endorsement by <strong>ACADEMY OF INFINITE METAPHYSICS</strong>.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">5. Limitation of Liability</h2>
+            <p>
+              This website is provided on an "as is" and "as available" basis without warranties of any kind, express or implied. To the fullest extent permitted by law, <strong>ACADEMY OF INFINITE METAPHYSICS</strong> shall not be liable for any indirect, incidental, or consequential damages arising from your access to or use of <strong>academyofinfinitemetaphysics.bond</strong>.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display font-bold text-2xl text-obsidian-900">6. Governing Law &amp; Contact Information</h2>
+            <p>
+              These Terms of Use shall be governed by and construed in accordance with the laws of the <strong>State of Missouri</strong>, without regard to its conflict of law principles. Inquiries regarding these Terms may be sent to:
+            </p>
+            <div class="bg-parchment-50 p-4 rounded-2xl border border-parchment-200 text-sm text-obsidian-900 space-y-1">
+              <p><strong>ACADEMY OF INFINITE METAPHYSICS</strong> (Federal EIN: 23-7428539)</p>
+              <p><strong>Email:</strong> <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-700 font-semibold hover:underline break-all">media@academyofinfinitemetaphysics.bond</a></p>
+              <p><strong>Address:</strong> 921 NW COLBERN RD, LEES SUMMIT MO 64086</p>
+              <p><strong>Official Domain:</strong> academyofinfinitemetaphysics.bond</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Structured Site-Wide Scholarly Footer -->
+  <footer class="bg-obsidian-950 text-parchment-200 border-t border-obsidian-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-obsidian-800">
+
+        <!-- Organization Identity -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-obsidian-900 border border-brass-500/50 flex items-center justify-center text-brass-400 shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="12,3 19.8,16.5 4.2,16.5" />
+                <polygon points="12,21 19.8,7.5 4.2,7.5" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-white text-xl tracking-wide leading-none">ACADEMY OF INFINITE METAPHYSICS</p>
+              <p class="text-xs text-brass-400 mt-1 break-all">academyofinfinitemetaphysics.bond</p>
+            </div>
+          </div>
+          <p class="text-sm text-obsidian-200/85 leading-relaxed">
+            A Lee's Summit, Missouri 501(c)(3) educational and philosophical nonprofit advancing metaphysical inquiry, consciousness studies, comparative wisdom traditions, and public symposia.
+          </p>
+          <div class="text-xs text-parchment-100 space-y-1 pt-1">
+            <p><span class="text-obsidian-200/75">Federal EIN:</span> <strong class="text-brass-400 font-mono">23-7428539</strong></p>
+            <p><span class="text-obsidian-200/75">Address:</span> 921 NW COLBERN RD, LEES SUMMIT MO 64086</p>
+            <p>
+              <span class="text-obsidian-200/75">Email:</span>
+              <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-400 hover:text-white underline break-all">
+                media@academyofinfinitemetaphysics.bond
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-white">Navigation</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" data-route="home" class="nav-link hover:text-brass-400 transition">Home</a></li>
+            <li><a href="#about" data-route="about" class="nav-link hover:text-brass-400 transition">About Us</a></li>
+            <li><a href="#contact" data-route="contact" class="nav-link hover:text-brass-400 transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Governance & Policies -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-white">Governance &amp; Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#privacy" data-route="privacy" class="nav-link hover:text-brass-400 transition">Privacy Policy</a></li>
+            <li><a href="#terms" data-route="terms" class="nav-link hover:text-brass-400 transition">Terms of Use</a></li>
+          </ul>
+          <p class="text-xs text-obsidian-200/75 pt-2 leading-relaxed">
+            ACADEMY OF INFINITE METAPHYSICS (EIN: 23-7428539) is a 501(c)(3) nonprofit institution governed by the laws of the State of Missouri.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-obsidian-200/75">
+        <p>&copy; <span id="current-year">2026</span> ACADEMY OF INFINITE METAPHYSICS. All rights reserved.</p>
+        <p>Official Website: <span class="text-parchment-100 font-medium break-all">academyofinfinitemetaphysics.bond</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Client-Side Routing & Interactive Logic -->
+  <script>
+    (function () {
+      const VALID_ROUTES = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageViews = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Hash-based multi-page navigation
+      function navigateTo(route, updateHash = true) {
+        const targetRoute = VALID_ROUTES.includes(route) ? route : 'home';
+
+        pageViews.forEach((section) => {
+          section.classList.toggle('active', section.id === `page-${targetRoute}`);
+        });
+
+        navLinks.forEach((link) => {
+          const linkRoute = link.getAttribute('data-route');
+          const isHeaderDesktopLink = link.closest('header nav');
+          const isMobileLink = link.classList.contains('mobile-nav-item');
+
+          if (isHeaderDesktopLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-obsidian-900', 'text-brass-400');
+              link.classList.remove('text-slate-700', 'hover:text-obsidian-900', 'hover:bg-parchment-200/70');
+            } else {
+              link.classList.remove('bg-obsidian-900', 'text-brass-400');
+              link.classList.add('text-slate-700', 'hover:text-obsidian-900', 'hover:bg-parchment-200/70');
+            }
+          }
+
+          if (isMobileLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-obsidian-900', 'text-brass-400');
+              link.classList.remove('text-slate-700', 'hover:bg-parchment-200/70');
+            } else {
+              link.classList.remove('bg-obsidian-900', 'text-brass-400');
+              link.classList.add('text-slate-700', 'hover:bg-parchment-200/70');
+            }
+          }
+        });
+
+        if (updateHash) {
+          history.replaceState(null, '', `#${targetRoute}`);
+        }
+
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const route = link.getAttribute('data-route');
+          if (route) {
+            e.preventDefault();
+            navigateTo(route, true);
+          }
+        });
+      });
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      window.addEventListener('hashchange', () => {
+        const hashRoute = window.location.hash.replace('#', '').toLowerCase();
+        navigateTo(hashRoute || 'home', false);
+      });
+
+      const initialRoute = window.location.hash.replace('#', '').toLowerCase() || 'home';
+      navigateTo(initialRoute, false);
+
+      // Interactive "Study Circles & Symposia Explorer" Filter & Accordion Logic
+      const filterPills = document.querySelectorAll('.symposium-filter-pill');
+      const symposiumCards = document.querySelectorAll('.symposium-card');
+
+      filterPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const selectedFilter = pill.getAttribute('data-filter');
+
+          filterPills.forEach((btn) => {
+            const isSelected = btn === pill;
+            btn.classList.toggle('bg-obsidian-900', isSelected);
+            btn.classList.toggle('text-brass-400', isSelected);
+            btn.classList.toggle('border-obsidian-900', isSelected);
+            btn.classList.toggle('bg-white', !isSelected);
+            btn.classList.toggle('text-obsidian-900', !isSelected);
+            btn.classList.toggle('border-parchment-300', !isSelected);
+          });
+
+          symposiumCards.forEach((card) => {
+            const cardCat = card.getAttribute('data-category');
+            const matches = selectedFilter === 'all' || cardCat === selectedFilter;
+            card.classList.toggle('hidden', !matches);
+          });
+        });
+      });
+
+      const expandBtns = document.querySelectorAll('.expand-symposium-btn');
+      expandBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const detailsPanel = btn.nextElementSibling;
+          const chevron = btn.querySelector('.symposium-chevron');
+          if (!detailsPanel) return;
+
+          const isNowHidden = detailsPanel.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(!isNowHidden));
+          if (chevron) {
+            chevron.classList.toggle('rotate-180', !isNowHidden);
+          }
+        });
+      });
+
+      // One-Click Copy Email on Contact Page
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyEmailLabel = document.getElementById('copy-email-label');
+      if (copyEmailBtn && copyEmailLabel) {
+        copyEmailBtn.addEventListener('click', () => {
+          const emailText = 'media@academyofinfinitemetaphysics.bond';
+          const tempArea = document.createElement('textarea');
+          tempArea.value = emailText;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyEmailLabel.textContent = 'Copied to Clipboard!';
+            setTimeout(() => {
+              copyEmailLabel.textContent = 'Copy Email Address';
+            }, 2500);
+          } catch (err) {
+            copyEmailLabel.textContent = emailText;
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      // Interactive Contact & Correspondence Form Validation & Confirmation
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const topic = document.getElementById('contact-topic').value;
+          const message = document.getElementById('contact-message').value.trim();
+
+          if (!name || !email || !message) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-red-400 bg-red-50 text-red-800 text-sm font-medium';
+            contactFeedback.textContent = 'Please complete your full name, email address, and message before submitting.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-red-400 bg-red-50 text-red-800 text-sm font-medium';
+            contactFeedback.textContent = 'Please enter a valid email address.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeTopic = topic.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+          contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-brass-500 bg-brass-50 text-obsidian-900 text-sm';
+          contactFeedback.innerHTML = `
+            <p class="font-bold mb-1">Thank you, ${safeName} — Correspondence Received</p>
+            <p><strong>ACADEMY OF INFINITE METAPHYSICS</strong> has logged your inquiry regarding <strong>${safeTopic}</strong>. For direct academic or media follow-up, you may also write to <a href="mailto:media@academyofinfinitemetaphysics.bond" class="text-brass-700 underline font-semibold break-all">media@academyofinfinitemetaphysics.bond</a>.</p>
+          `;
+          contactFeedback.classList.remove('hidden');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
